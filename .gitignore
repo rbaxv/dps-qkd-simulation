@@ -1,0 +1,23 @@
+# Virtual environments — NEVER commit
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Outputs
+*.png
+*.pdf
+results/
+*.npz
